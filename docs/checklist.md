@@ -1,0 +1,34 @@
+# Before you submit: checklist
+
+Copy this into your notes and tick it off.
+
+**Works**
+- [ ] Opens over `https://` on a phone, with no errors in the console.
+- [ ] Every main screen works on a 360 px wide phone, with no sideways scrolling.
+- [ ] Text inputs are at least 16 px (or iPhone zooms in).
+- [ ] Does what your description says.
+
+**Installable**
+- [ ] `manifest.webmanifest` with `name`, `short_name`, `start_url`, `display: "standalone"`, `theme_color`.
+- [ ] Icons: 192 px, 512 px, and a 512 px `"purpose": "maskable"` one (keep the art inside the middle 80%).
+- [ ] `<link rel="apple-touch-icon" href="icon-180.png">` for iPhone.
+- [ ] Added it to a home screen on Android and iPhone: right name, right icon, opens full screen.
+
+**Updates itself**
+- [ ] A service worker, with a name/version (`CACHE`) you change on every release.
+- [ ] `<script src="https://readnit.com/sdk/update.js" defer></script>`, or your own "New version · Update" bar and pull to refresh (both required).
+- [ ] Tested: deploy a change, bring the installed app back to the front, see the bar, tap it, get the new version.
+
+**Fast**
+- [ ] [PageSpeed](https://pagespeed.web.dev) on **Mobile**: aim for **90+** (ϟ). Under 50 shows 𓆉 slow.
+
+**Safe and honest**
+- [ ] Clean on [Safe Browsing](https://transparencyreport.google.com/safe-browsing/search) and [VirusTotal](https://www.virustotal.com).
+- [ ] A privacy note if you collect anything about people.
+- [ ] Nothing illegal, adult, scammy or copied.
+
+**Listing**
+- [ ] Name (60 characters max) and a plain-words description (280 max).
+- [ ] 4 to 8 phone screenshots, with sample data, not real people's.
+- [ ] `<meta name="app-version" content="1.0.0">` on your app's page ([requirement 17](must-haves/17-version.md)), the same number as `CACHE` and the version shown in the app.
+- [ ] After every release: raise the version and post it in **My apps → Post an update**.

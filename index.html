@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Hello Readnit</title>
+  <meta name="description" content="A tiny notes app: the starter template for apps on Readnit." />
+  <meta name="theme-color" content="#4285F4" />
+  <!-- Required on Readnit: your version, the same as VERSION in app.js and CACHE in sw.js. Raise it on every release. -->
+  <meta name="app-version" content="1.0.0" />
+  <!-- Installable: manifest + icons (Android/desktop read the manifest, iPhone reads apple-touch-icon) -->
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <!-- Fast: one small stylesheet, system fonts, nothing that blocks the first paint -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header>
+    <h1>Hello Readnit</h1>
+    <p>Your notes stay on this phone. Works offline.</p>
+  </header>
+
+  <main>
+    <form id="add" autocomplete="off">
+      <input id="text" placeholder="Write a note…" maxlength="200" aria-label="New note" />
+      <button type="submit">Add</button>
+    </form>
+    <ul id="notes"></ul>
+    <p id="empty" class="hint">No notes yet. Add your first one above.</p>
+  </main>
+
+  <footer class="hint">Version <span id="ver"></span> · Made with the <a href="https://github.com/readnit/helloreadnit">Readnit starter</a> · <a href="privacy.html">Privacy</a></footer>
+
+  <script src="./app.js" defer></script>
+  <!-- Required on Readnit: updates itself on people's phones (shows "New version available · Update") -->
+  <script src="https://readnit.com/sdk/update.js" defer></script>
+</body>
+</html>
