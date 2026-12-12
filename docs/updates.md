@@ -75,6 +75,10 @@ there's no browser around it, and on iPhone nothing happens at all when you pull
 Every Readnit app page has a **What's new** section with your version history.
 
 - Give each release a version (this starter keeps it in `VERSION` in `app.js` and shows it in the footer).
+- **Required: tell people inside your app, too.** Add an entry at the top of `versions.json` (same number as
+  `app-version`, a date, and a few plain lines). The update helper reads it and, the first time someone opens the
+  app after updating, shows "What's new in <your app>" once. Full rule and options:
+  [requirement 18](must-haves/18-whats-new.md).
 - After you release, post it in Readnit: **My apps → Post an update**. Pick what changed: **App update**,
   **Terms of use changed** or **Privacy policy changed**. Write one change per line, in plain words
   ("Photos load faster", not "refactored image pipeline"). Version: up to 20 characters. Notes: up to 800.
@@ -82,10 +86,11 @@ Every Readnit app page has a **What's new** section with your version history.
 
 ## Release checklist
 
-1. Bump `VERSION` in `app.js`.
-2. Change `CACHE` in `sw.js` (for example to the new version or the date).
-3. Deploy.
-4. Post the update in Readnit → My apps.
+1. Bump `VERSION` in `app.js` and `app-version` in `index.html`.
+2. Add the new version at the top of `versions.json`, with what changed in plain words.
+3. Change `CACHE` in `sw.js` (for example to the new version or the date).
+4. Deploy.
+5. Post the update in Readnit → My apps.
 
 ## Tell Readnit about every release
 

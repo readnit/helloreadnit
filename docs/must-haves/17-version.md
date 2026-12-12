@@ -57,4 +57,4 @@ Full guide: [updates.md](../updates.md#tell-readnit-about-every-release).
 
 ---
 
-[← All requirements](../requirements.md#must-have)
+[← All requirements](../requirements.md#must-have) · [Next: 18 · Tells people what's new →](18-whats-new.md)

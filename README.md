@@ -25,13 +25,15 @@ Copy it, replace the notes app with yours, and you already meet everything Readn
 | `manifest.webmanifest` | Name, colours and icons, so the app can be added to the home screen. |
 | `icons/` | 192, 512 and maskable 512 PNGs for Android, 180 PNG for iPhone, and an SVG. |
 | `sw.js` | Service worker: newest files first, cached copy when offline. |
-| `readnit.com/sdk/update.js` | One script line in `index.html`: shows "New version available · Update" on people's phones when you release, and adds pull to refresh on the home screen. |
+| `readnit.com/sdk/update.js` | One script line in `index.html`: shows "New version available · Update" on people's phones when you release, adds pull to refresh on the home screen, and shows "What's new" after an update. |
+| `versions.json` | What changed in each version, newest first, in plain words. The update helper shows it once after people update. |
 
 ## What Readnit asks for (all done here)
 
 - **HTTPS link** that opens and works on a phone.
 - **Installable:** a web manifest and icons (192, 512 and a maskable one), plus `apple-touch-icon` for iPhone.
 - **Update button (required, not optional):** a service worker plus the update helper, so people see "New version available · Update" and get the new version with one tap. Apps without it are not accepted. A web app on the home screen has no app store to update it, and an iPhone often just wakes the app from memory, so without this people can stay on an old version.
+- **"What's new" after every update (required):** `versions.json` holds a few plain lines per version; the first time someone opens the app after updating, they see what changed, once. See [requirement 18](docs/must-haves/18-whats-new.md).
 - **Fast on phones:** Readnit shows every app's speed on its page: ϟ very fast (90+), 𓃹 fast (50 to 89), 𓆉 slow (under 50), measured with Google PageSpeed. This starter scores 100. See [docs/speed.md](docs/speed.md).
 - **4 to 8 screenshots** from a phone when you submit.
 
@@ -40,7 +42,7 @@ Copy it, replace the notes app with yours, and you already meet everything Readn
 1. Click **Use this template** on GitHub (or download the files).
 2. Change the name, colours and description in `manifest.webmanifest` and `index.html`, and swap the icons in `icons/`.
 3. Write your app in `app.js` (and `index.html` / `style.css`).
-4. Every release: bump `VERSION` in `app.js` **and** `CACHE` in `sw.js`. Changing `CACHE` is how phones notice there's a new version.
+4. Every release: bump `VERSION` in `app.js`, `app-version` in `index.html` **and** `CACHE` in `sw.js` (changing `CACHE` is how phones notice there's a new version), and add the version at the top of `versions.json` with what changed.
 
 ## Try it on your computer
 

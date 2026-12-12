@@ -26,6 +26,7 @@ Tap a number for the full guide: why it matters, how to do it, common mistakes, 
 | [15](must-haves/15-speed.md) | [**Reasonably fast**](must-haves/15-speed.md): Loads on a phone in a few seconds. Your speed shows on your page: aim for ϟ (90+). | Readnit measures it with Google PageSpeed when you submit, after every update, and once a month. |
 | [16](must-haves/16-age-rating.md) | [**The right age rating**](must-haves/16-age-rating.md): Say who your app is for (Everyone, 12+, 16+ or 18+) and what in it needs care: chats with strangers, violence, alcohol, purchases, location. | We compare your rating with what we see in the app, including what people can post. |
 | [17](must-haves/17-version.md) | [**Shows its version, and every release is posted on Readnit**](must-haves/17-version.md): `<meta name="app-version" content="1.4.0">` in the HTML of your app's page, the same for everyone, only ever going up; each time it changes, post the update in My apps. | We read your version every 6 hours, as your users get it; a new version with no update posted gets a reminder in My apps, and a missing tag, a version going backwards or a different page for Readnit sends the app back to review. |
+| [18](must-haves/18-whats-new.md) | [**Tells people what's new after every update**](must-haves/18-whats-new.md): A `versions.json` file with a few plain lines per version; the first time someone opens the app after updating, it shows "What's new" once. | We install it, you release a version, we tap Update and look for the window. |
 
 ## Strongly recommended
 
