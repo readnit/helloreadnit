@@ -62,4 +62,4 @@ Full guide: [updates.md](../updates.md#versions-and-whats-new).
 
 ---
 
-[← All requirements](../requirements.md#must-have)
+[← All requirements](../requirements.md#must-have) · [Next: 19 · Tells people when it moves →](19-moving.md)

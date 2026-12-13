@@ -12,14 +12,14 @@ A web app can change at any time without review. If it turns into something else
 
 ## How to do it
 
-1. Keep the same address. If you move, keep a redirect from the old one and tell us.
+1. Keep the same address. If you do move, the old address must tell people and stay online for 90 days ([requirement 19](19-moving.md)).
 2. Post every release in **My apps → Post an update**.
 3. Never turn an approved app into something different (a different service, a store, adult content, a redirect).
 
 ## Common mistakes
 
 - Letting the domain expire (someone else can buy it).
-- Replacing the app with a "we moved" page and no redirect.
+- Moving to a new address without the "This app has moved" notice on the old one ([requirement 19](19-moving.md)).
 
 ## Test it yourself
 

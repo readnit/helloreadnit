@@ -119,7 +119,7 @@ anyone who installed the old address sees "This app has moved", with the new add
 home screen again. This works through the update helper (`readnit.com/sdk/update.js`), so keep it on the old address.
 You can also show it right away by adding `data-moved-to="https://your.new.address"` to the update helper's script tag.
 
-Keep the old address online for at least 90 days.
+Keep the old address online for at least 90 days. This is [requirement 19](must-haves/19-moving.md).
 
 ### Closing your app
 
