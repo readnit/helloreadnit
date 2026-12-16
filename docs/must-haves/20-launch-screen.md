@@ -1,8 +1,9 @@
 # 20 · Opens with a 2-second launch screen
 
-**The rule:** Every time your app opens, it shows a launch screen for **2 seconds**: your app's icon, its name and a
-bar that fills up, on your app's background colour, with "Readnit" at the bottom. Your app loads behind it, so when
-the screen fades away everything is already there: no half-drawn page, no jumping, no flicker.
+**The rule:** Every time your app opens, it shows a launch screen for **2 seconds**: your app's icon builds itself
+(its background pops in, then the mark slides into place) and the app's name rises under it, on your app's background
+colour. No loading bar. Your app loads behind it, so when the screen fades away everything is already there: no
+half-drawn page, no jumping, no flicker. A tap skips it.
 
 **How we check it:** We open your app from the home screen and in a browser, and time the launch screen: about 2
 seconds, then a short fade. It must not show again when moving between screens inside the app, and it must not
@@ -21,9 +22,9 @@ be ready on a phone, and short enough not to feel slow.
 
 1. Put this right after `<body>`, with your icon (inline SVG works best: it shows at once), name and colours:
    ```html
-   <div id="rl" aria-hidden="true"><div class="rl-w"><svg class="rl-i">…your icon…</svg><div class="rl-n">My App</div><div class="rl-b"><i></i></div></div><div class="rl-by">Readnit</div></div>
-   <style>/* see index.html in this starter: #rl covers the screen, the icon pops in, the bar fills in 2 s */</style>
-   <script>(function(){var d=document.getElementById("rl"),t=Math.max(0,2000-performance.now());setTimeout(function(){d.classList.add("out");setTimeout(function(){d.remove()},400)},t)})();</script>
+   <div id="rl" aria-hidden="true"><svg class="rl-i"><g class="rl-bg">…your icon's background…</g><g class="rl-mk">…the rest of your icon…</g></svg><b>My App</b></div>
+   <style>/* see index.html in this starter: #rl covers the screen, the background pops in, the mark slides in, the name rises */</style>
+   <script>(function(){var s=document.getElementById("rl");function go(){s.classList.add("out");setTimeout(function(){s.remove()},360)}s.onclick=go;setTimeout(go,Math.max(0,2000-performance.now()))})();</script>
    ```
 2. Keep the CSS and the script inline (not in a separate file), so the launch screen paints in the first frame.
 3. The 2 seconds count from when the page starts loading, not from when your code runs: a slow start doesn't make it longer.
@@ -33,4 +34,4 @@ be ready on a phone, and short enough not to feel slow.
 
 - Don't make it longer than 2 seconds, or wait for your data before closing it.
 - Don't show it again on every screen change inside the app; only when the app opens.
-- Don't put ads, offers or questions on it.
+- Don't put ads, offers, questions or a loading bar on it.
