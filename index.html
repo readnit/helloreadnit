@@ -29,7 +29,7 @@
 #rl b{font:800 28px/1.1 system-ui,-apple-system,"Segoe UI",sans-serif;color:#111111;letter-spacing:-.01em;opacity:0;animation:rl-t .5s .95s cubic-bezier(.2,.8,.3,1) forwards}
 @keyframes rl-s{0%{transform:scale(.3);opacity:0}100%{transform:none;opacity:1}}@keyframes rl-k{0%{transform:translateY(30%) scale(.7);opacity:0}100%{transform:none;opacity:1}}@keyframes rl-t{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:none}}
 </style>
-<script>(function(){var s=document.getElementById("rl");if(!s)return;function go(){if(!s.parentNode)return;s.classList.add("out");setTimeout(function(){s.remove()},360)}s.onclick=go;var raf=window.requestAnimationFrame||function(f){setTimeout(f,16)};raf(function(){raf(function(){setTimeout(go,2000)})})})();</script>
+<script>(function(){var s=document.getElementById("rl");if(!s)return;try{if(sessionStorage.getItem("rl-skip")){sessionStorage.removeItem("rl-skip");if(s)s.remove();return}}catch(e){}function go(){if(!s.parentNode)return;s.classList.add("out");setTimeout(function(){s.remove()},360)}s.onclick=go;var raf=window.requestAnimationFrame||function(f){setTimeout(f,16)};raf(function(){raf(function(){setTimeout(go,2000)})})})();</script>
 <!-- /readnit-launch -->
 
 

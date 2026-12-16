@@ -31,7 +31,8 @@ pull down anyway, out of habit. When nothing happens, the app feels stuck or bro
    };
    ```
 
-   Without it, letting go reloads the page.
+   Without it, letting go reloads the page. It tells the launch screen to skip itself that once (it sets
+   `sessionStorage` `rl-skip`), as long as your launch screen has the starter's check for it.
 3. While a sheet or dialog is open, give it `aria-modal="true"` (or put the class `sheet-open` on `<body>`), so
    pulling inside it scrolls it instead of refreshing.
 4. If you build your own instead, keep the same behaviour: only from the very top, a visible sign that it's working,

@@ -39,3 +39,5 @@ be ready on a phone, and short enough not to feel slow.
 **Count the 2 seconds from when the screen shows, not from the page request.** On a phone with a slow connection the first paint can come a second or more after the request, so a timer counted from the request closes the animation before it has moved. Wait for the first frame (two `requestAnimationFrame` calls), then 2 seconds.
 
 **Move HTML layers, not shapes inside the SVG.** Phones (Safari above all) run `transform` and `opacity` animations of HTML elements on the graphics chip, so they keep moving while your app loads; animations of shapes inside an `<svg>` run on the main thread and stop while it's busy. Put each moving part in its own `<div>` (with its own small `<svg>` inside) and animate the `<div>`.
+
+**Skip it after a pull to refresh.** When someone pulls down to refresh ([requirement 21](21-pull-to-refresh.md)) and the page reloads, the launch screen must not play again. The starter's launch script checks `sessionStorage` for `rl-skip` and, if it's there, removes itself at once.
