@@ -1,0 +1,36 @@
+# 20 · Opens with a 2-second launch screen
+
+**The rule:** Every time your app opens, it shows a launch screen for **2 seconds**: your app's icon, its name and a
+bar that fills up, on your app's background colour, with "Readnit" at the bottom. Your app loads behind it, so when
+the screen fades away everything is already there: no half-drawn page, no jumping, no flicker.
+
+**How we check it:** We open your app from the home screen and in a browser, and time the launch screen: about 2
+seconds, then a short fade. It must not show again when moving between screens inside the app, and it must not
+slow your PageSpeed score below what [requirement 15](15-speed.md) asks.
+
+**In the starter:** Already in `index.html`, right after `<body>` (between `<!-- readnit-launch` and
+`<!-- /readnit-launch -->`). Change the icon, the name and the colours to your app's.
+
+## Why it matters
+
+The first second decides how an app feels. A calm, branded launch screen hides the moment when fonts, data and
+pictures are still arriving, and tells people whose app they opened. Two seconds is long enough for a typical app to
+be ready on a phone, and short enough not to feel slow.
+
+## How to do it
+
+1. Put this right after `<body>`, with your icon (inline SVG works best: it shows at once), name and colours:
+   ```html
+   <div id="rl" aria-hidden="true"><div class="rl-w"><svg class="rl-i">…your icon…</svg><div class="rl-n">My App</div><div class="rl-b"><i></i></div></div><div class="rl-by">Readnit</div></div>
+   <style>/* see index.html in this starter: #rl covers the screen, the icon pops in, the bar fills in 2 s */</style>
+   <script>(function(){var d=document.getElementById("rl"),t=Math.max(0,2000-performance.now());setTimeout(function(){d.classList.add("out");setTimeout(function(){d.remove()},400)},t)})();</script>
+   ```
+2. Keep the CSS and the script inline (not in a separate file), so the launch screen paints in the first frame.
+3. The 2 seconds count from when the page starts loading, not from when your code runs: a slow start doesn't make it longer.
+4. Respect "Reduce motion": the starter turns the animations off and still shows the screen for 2 seconds.
+
+## Don'ts
+
+- Don't make it longer than 2 seconds, or wait for your data before closing it.
+- Don't show it again on every screen change inside the app; only when the app opens.
+- Don't put ads, offers or questions on it.

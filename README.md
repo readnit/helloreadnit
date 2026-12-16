@@ -35,6 +35,7 @@ Copy it, replace the notes app with yours, and you already meet everything Readn
 - **Update button (required, not optional):** a service worker plus the update helper, so people see "New version available · Update" and get the new version with one tap. Apps without it are not accepted. A web app on the home screen has no app store to update it, and an iPhone often just wakes the app from memory, so without this people can stay on an old version.
 - **"What's new" after every update (required):** `versions.json` holds a few plain lines per version; the first time someone opens the app after updating, they see what changed, once. See [requirement 18](docs/must-haves/18-whats-new.md).
 - **Moving to a new address (required):** the old address tells everyone where the app went and how to install it again, and stays online for 90 days. The update helper shows the notice. See [requirement 19](docs/must-haves/19-moving.md).
+- **2-second launch screen (required):** every time the app opens, your icon, name and a filling bar for 2 seconds while it loads behind it. Already in the starter's `index.html`. See [requirement 20](docs/must-haves/20-launch-screen.md).
 - **Fast on phones:** Readnit shows every app's speed on its page: ϟ very fast (90+), 𓃹 fast (50 to 89), 𓆉 slow (under 50), measured with Google PageSpeed. This starter scores 100. See [docs/speed.md](docs/speed.md).
 - **4 to 8 screenshots** from a phone when you submit.
 
