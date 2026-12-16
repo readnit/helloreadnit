@@ -21,6 +21,7 @@ Copy this into your notes and tick it off.
 
 **Fast**
 - [ ] The 2-second launch screen (icon builds itself, name rises, no loading bar) shows every time the app opens, while it loads behind it ([requirement 20](must-haves/20-launch-screen.md)).
+- [ ] Pulling down at the top of a screen refreshes it, also from the home screen ([requirement 21](must-haves/21-pull-to-refresh.md)).
 - [ ] [PageSpeed](https://pagespeed.web.dev) on **Mobile**: aim for **90+** (ϟ). Under 50 shows 𓆉 slow.
 
 **Grow (recommended)**
