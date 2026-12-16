@@ -11,6 +11,7 @@ Copy it, replace the notes app with yours, and you already meet everything Readn
 |---|---|
 | [Requirements](docs/requirements.md) | What every app on Readnit needs, how we check it, and what isn't allowed. |
 | [Speed](docs/speed.md) | How Readnit rates speed (ϟ 𓃹 𓆉), where the score comes from, and the fixes that matter most. |
+| [Rewards for sharing](docs/sharing-rewards.md) | Recommended: pay your users for bringing friends who stay, with Readnit checking every code. |
 | [Updates](docs/updates.md) | Keeping your app up to date on people's phones, versions and "What's new". |
 | [Listing](docs/listing.md) | The submit form, age rating and content notes, screenshots, review, and running your listing once it's live. |
 | [Checklist](docs/checklist.md) | Everything to tick off before you submit. |
@@ -36,6 +37,7 @@ Copy it, replace the notes app with yours, and you already meet everything Readn
 - **"What's new" after every update (required):** `versions.json` holds a few plain lines per version; the first time someone opens the app after updating, they see what changed, once. See [requirement 18](docs/must-haves/18-whats-new.md).
 - **Moving to a new address (required):** the old address tells everyone where the app went and how to install it again, and stays online for 90 days. The update helper shows the notice. See [requirement 19](docs/must-haves/19-moving.md).
 - **2-second launch screen (required):** every time the app opens, your icon builds itself and your name rises under it, for 2 seconds while it loads behind it. Already in the starter's `index.html`. See [requirement 20](docs/must-haves/20-launch-screen.md).
+- **Rewards for sharing (recommended):** put money on sharing and your users get paid when friends they invite really use your app. One script line and a database rule. See [docs/sharing-rewards.md](docs/sharing-rewards.md).
 - **Fast on phones:** Readnit shows every app's speed on its page: ϟ very fast (90+), 𓃹 fast (50 to 89), 𓆉 slow (under 50), measured with Google PageSpeed. This starter scores 100. See [docs/speed.md](docs/speed.md).
 - **4 to 8 screenshots** from a phone when you submit.
 

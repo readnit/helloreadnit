@@ -23,6 +23,9 @@ Copy this into your notes and tick it off.
 - [ ] The 2-second launch screen (icon builds itself, name rises, no loading bar) shows every time the app opens, while it loads behind it ([requirement 20](must-haves/20-launch-screen.md)).
 - [ ] [PageSpeed](https://pagespeed.web.dev) on **Mobile**: aim for **90+** (ϟ). Under 50 shows 𓆉 slow.
 
+**Grow (recommended)**
+- [ ] Rewards for sharing: `readnit.com/sdk/share.js`, the `readnit_share` rule and a bounty on Speaknit ([how](sharing-rewards.md)).
+
 **Safe and honest**
 - [ ] Clean on [Safe Browsing](https://transparencyreport.google.com/safe-browsing/search) and [VirusTotal](https://www.virustotal.com).
 - [ ] A privacy note if you collect anything about people.
