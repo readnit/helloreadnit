@@ -28,7 +28,7 @@ be ready on a phone, and short enough not to feel slow.
    ```
 2. Keep the CSS and the script inline (not in a separate file), so the launch screen paints in the first frame.
 3. The 2 seconds count from when the page starts loading, not from when your code runs: a slow start doesn't make it longer.
-4. Respect "Reduce motion": the starter turns the animations off and still shows the screen for 2 seconds.
+4. Keep it moving with "Reduce motion" on too: many phones have it on, and a still launch screen looks broken. The animation is short and gentle, with no flashing.
 
 ## Don'ts
 
