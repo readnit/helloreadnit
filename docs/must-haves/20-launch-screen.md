@@ -24,7 +24,7 @@ be ready on a phone, and short enough not to feel slow.
    ```html
    <div id="rl" aria-hidden="true"><svg class="rl-i"><g class="rl-bg">…your icon's background…</g><g class="rl-mk">…the rest of your icon…</g></svg><b>My App</b></div>
    <style>/* see index.html in this starter: #rl covers the screen, the background pops in, the mark slides in, the name rises */</style>
-   <script>(function(){var s=document.getElementById("rl");function go(){s.classList.add("out");setTimeout(function(){s.remove()},360)}s.onclick=go;setTimeout(go,Math.max(0,2000-performance.now()))})();</script>
+   <script>(function(){var s=document.getElementById("rl");function go(){s.classList.add("out");setTimeout(function(){s.remove()},360)}s.onclick=go;requestAnimationFrame(function(){requestAnimationFrame(function(){setTimeout(go,2000)})})})();</script>
    ```
 2. Keep the CSS and the script inline (not in a separate file), so the launch screen paints in the first frame.
 3. The 2 seconds count from when the page starts loading, not from when your code runs: a slow start doesn't make it longer.
@@ -35,3 +35,7 @@ be ready on a phone, and short enough not to feel slow.
 - Don't make it longer than 2 seconds, or wait for your data before closing it.
 - Don't show it again on every screen change inside the app; only when the app opens.
 - Don't put ads, offers, questions or a loading bar on it.
+
+**Count the 2 seconds from when the screen shows, not from the page request.** On a phone with a slow connection the first paint can come a second or more after the request, so a timer counted from the request closes the animation before it has moved. Wait for the first frame (two `requestAnimationFrame` calls), then 2 seconds.
+
+**Move HTML layers, not shapes inside the SVG.** Phones (Safari above all) run `transform` and `opacity` animations of HTML elements on the graphics chip, so they keep moving while your app loads; animations of shapes inside an `<svg>` run on the main thread and stop while it's busy. Put each moving part in its own `<div>` (with its own small `<svg>` inside) and animate the `<div>`.
