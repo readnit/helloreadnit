@@ -13,6 +13,7 @@ Copy this into your notes and tick it off.
 - [ ] Icons: 192 px, 512 px, and a 512 px `"purpose": "maskable"` one (keep the art inside the middle 80%).
 - [ ] `<link rel="apple-touch-icon" href="icon-180.png">` for iPhone.
 - [ ] Added it to a home screen on Android and iPhone: right name, right icon, opens full screen.
+- [ ] `<script src="https://readnit.com/sdk/install.js" defer></script>`, or your own "save to home screen" prompt: opened in a phone's browser, people see how to save the app (an Install button on Android when the browser offers one, the Share → Add to Home Screen steps on iPhone); never on computers, never inside the saved app.
 
 **Updates itself**
 - [ ] A service worker, with a name/version (`CACHE`) you change on every release.
