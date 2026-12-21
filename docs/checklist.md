@@ -31,6 +31,7 @@ Copy this into your notes and tick it off.
 **Safe and honest**
 - [ ] Clean on [Safe Browsing](https://transparencyreport.google.com/safe-browsing/search) and [VirusTotal](https://www.virustotal.com).
 - [ ] A privacy note if you collect anything about people.
+- [ ] Your name in the app and a **Support** button (menu, account or settings) that opens a contact form or an email you read ([requirement 12](must-haves/12-contact.md)).
 - [ ] Nothing illegal, adult, scammy or copied.
 
 **Listing**

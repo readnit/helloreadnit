@@ -29,4 +29,4 @@ It's the law in most places (LGPD in Brazil, GDPR in the EU, CCPA in California)
 
 ---
 
-[← All requirements](../requirements.md#must-have) · [Next: 12 · Who's behind it →](12-contact.md)
+[← All requirements](../requirements.md#must-have) · [Next: 12 · Who's behind it, and a Support button →](12-contact.md)
