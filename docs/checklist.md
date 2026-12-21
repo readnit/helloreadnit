@@ -37,7 +37,7 @@ Copy this into your notes and tick it off.
 **Listing**
 - [ ] Name (60 characters max) and a plain-words description (280 max).
 - [ ] 4 to 8 phone screenshots, with sample data, not real people's.
-- [ ] `<meta name="app-version" content="1.0.0">` on your app's page ([requirement 17](must-haves/17-version.md)), the same number as `CACHE` and the version shown in the app.
+- [ ] `<meta name="app-version" content="1.0.0">` on your app's page ([requirement 17](must-haves/17-version.md)), the same number as `CACHE`, and shown at the bottom of the sign-in, main and account screens.
 - [ ] `versions.json` with an entry for this version, newest first, in plain words; after an update the app shows "What's new" once ([requirement 18](must-haves/18-whats-new.md)).
 - [ ] If the app ever changes address: the old one keeps the update helper, shows "This app has moved" and stays online for 90 days ([requirement 19](must-haves/19-moving.md)).
 - [ ] After every release: raise the version and post it in **My apps → Post an update**.

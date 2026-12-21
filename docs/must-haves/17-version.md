@@ -1,7 +1,7 @@
-# 17 · Shows its version, and every release is posted on Readnit
+# 17 · Shows its version at the bottom, and every release is posted on Readnit
 
-**The rule:** Your app's page declares its version number, and every time it changes you post the update on Readnit
-(My apps → Post an update), so people see what's new.
+**The rule:** Your app's page declares its version number, your app shows that number at the bottom of its screens,
+and every time it changes you post the update on Readnit (My apps → Post an update), so people see what's new.
 
 **How we check it:** Readnit reads your version every 6 hours. When it changes and no update was posted, My apps
 reminds you to post one, and your app's speed is measured again. Apps that keep releasing without posting may be
@@ -37,20 +37,25 @@ visible, for us and for your users.
    ```html
    <meta name="app-version" content="1.4.0">
    ```
-2. Use one number everywhere: this meta tag, the version you show in your app (settings or footer), and the
-   `CACHE` name in your service worker (`myapp-1.4.0`).
-3. On every release, raise it (1.4.0 → 1.4.1 for fixes, 1.5.0 for new features, 2.0.0 for big changes).
-4. Then open Readnit → My apps → **Post an update**, with the same version and a line per change, in plain words.
+2. Show the version at the bottom of your app's screens, in small quiet text (for example "My App · Version 1.4.0"):
+   on the sign-in screen, the main screens and the account or settings screen. People and support need to see at a
+   glance which version is open, without digging through menus.
+3. Use one number everywhere: this meta tag, the version shown at the bottom, and the `CACHE` name in your service
+   worker (`myapp-1.4.0`).
+4. On every release, raise it (1.4.0 → 1.4.1 for fixes, 1.5.0 for new features, 2.0.0 for big changes).
+5. Then open Readnit → My apps → **Post an update**, with the same version and a line per change, in plain words.
 
 ## Common mistakes
 
 - Changing the app but not the number, or changing the number but not posting the update.
 - A different number in each place (meta, screen, service worker).
+- The version hidden deep in a menu instead of shown at the bottom of the screens.
 - Putting the meta tag on another page instead of the one people open.
 
 ## Test it yourself
 
 - Open your app, View Source, and search for `app-version`: you should see your current number.
+- Scroll to the bottom of the sign-in screen and the main screens: the same number is there.
 - After a release, check My apps on Readnit: your new version is the latest in "What's new".
 
 Full guide: [updates.md](../updates.md#tell-readnit-about-every-release).
