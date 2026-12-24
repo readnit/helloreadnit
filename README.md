@@ -38,6 +38,7 @@ Copy it, replace the notes app with yours, and you already meet everything Readn
 - **Moving to a new address (required):** the old address tells everyone where the app went and how to install it again, and stays online for 90 days. The update helper shows the notice. See [requirement 19](docs/must-haves/19-moving.md).
 - **2-second launch screen (required):** every time the app opens, your icon builds itself and your name rises under it, for 2 seconds while it loads behind it. Already in the starter's `index.html`. See [requirement 20](docs/must-haves/20-launch-screen.md).
 - **Pull down to refresh (required):** at the top of any screen, pulling down refreshes it, also when the app is opened from the home screen. One line, already in the starter. See [requirement 21](docs/must-haves/21-pull-to-refresh.md).
+- **Emails about policy changes (required if people have accounts):** when your terms or privacy policy change, everyone with an account gets an email saying what changed. See [requirement 22](docs/must-haves/22-policy-emails.md).
 - **Rewards for sharing (recommended):** put money on sharing and your users get paid when friends they invite really use your app. One script line and a database rule. See [docs/sharing-rewards.md](docs/sharing-rewards.md).
 - **Fast on phones:** Readnit shows every app's speed on its page: ϟ very fast (90+), 𓃹 fast (50 to 89), 𓆉 slow (under 50), measured with Google PageSpeed. This starter scores 100. See [docs/speed.md](docs/speed.md).
 - **4 to 8 screenshots** from a phone when you submit.

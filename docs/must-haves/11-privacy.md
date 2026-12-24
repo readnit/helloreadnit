@@ -16,7 +16,7 @@ It's the law in most places (LGPD in Brazil, GDPR in the EU, CCPA in California)
 2. Link it where people sign up and from the app's menu or footer.
 3. Let people delete their account and data from inside the app, or by a clear request.
 4. Collect only what you need. If you don't need it, don't ask for it.
-5. When you change it, post it in **My apps → Post an update** as "Privacy policy changed".
+5. When you change it, email everyone with an account ([requirement 22](22-policy-emails.md)) and post it in **My apps → Post an update** as "Privacy policy changed".
 
 ## Common mistakes
 

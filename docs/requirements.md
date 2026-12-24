@@ -30,6 +30,7 @@ Tap a number for the full guide: why it matters, how to do it, common mistakes, 
 | [19](must-haves/19-moving.md) | [**Tells people when it moves to a new address**](must-haves/19-moving.md): If the address changes, the old one shows "This app has moved" inside the app, with the new address and how to install it again, and stays online for at least 90 days. | When you tell us about a move, we open the old address, installed and in a browser, and look for the notice and a working button. |
 | [20](must-haves/20-launch-screen.md) | [**Opens with a 2-second launch screen**](must-haves/20-launch-screen.md): Every time it opens, your icon builds itself and your name rises under it, on your background colour, for 2 seconds, while the app loads behind it. | We open it from the home screen and in a browser and time it: about 2 seconds, then a short fade; not shown again inside the app. |
 | [21](must-haves/21-pull-to-refresh.md) | [**Pull down to refresh**](must-haves/21-pull-to-refresh.md): At the top of any screen, pulling down and letting go refreshes it, with a small spinning circle, also when opened from the home screen. | We open it from a phone's home screen and pull down at the top of the main screens: the content refreshes, and nothing fires mid-page or inside an open sheet. |
+| [22](must-haves/22-policy-emails.md) | [**Emails people when your terms or privacy policy change**](must-haves/22-policy-emails.md): Everyone with an account gets an email saying what changed, when it starts and where to read it; at least 15 days ahead when it affects their data, money or rights. Apps without accounts say it in "What's new". | We may ask how your app emails its users; when you post a terms or privacy change, we look for the email in our test account. |
 
 ## Strongly recommended
 
@@ -66,8 +67,8 @@ much trouble you'll have later.
 - **Price clearly**: if anything costs money, say how much before people pay; no hidden subscriptions.
   Payments must go through a real payment provider.
 - **Ads, if any**, must be clearly ads, must not cover the content, and must not trick people into tapping.
-- **Post your changes**: when you change your terms or privacy policy, post it in **My apps → Post an update**
-  so people are told.
+- **Post your changes**: when you change your terms or privacy policy, post it in **My apps → Post an update**,
+  besides the email to everyone with an account ([requirement 22](must-haves/22-policy-emails.md)).
 
 ### People under 18
 

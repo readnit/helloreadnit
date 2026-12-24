@@ -82,7 +82,7 @@ Every Readnit app page has a **What's new** section with your version history.
 - After you release, post it in Readnit: **My apps → Post an update**. Pick what changed: **App update**,
   **Terms of use changed** or **Privacy policy changed**. Write one change per line, in plain words
   ("Photos load faster", not "refactored image pipeline"). Version: up to 20 characters. Notes: up to 800.
-- Changed your terms or privacy policy? Post it, so people know.
+- Changed your terms or privacy policy? **Required:** email everyone with an account ([requirement 22](must-haves/22-policy-emails.md)), and post it here too.
 
 ## Release checklist
 
